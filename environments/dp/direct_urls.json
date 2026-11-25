@@ -1,0 +1,643 @@
+{
+  "fasteners": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/fasteners_1782389293410/work"
+  },
+  "pyjwt": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pyjwt_1732782409051/work"
+  },
+  "zarr": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/zarr_1655999983354/work"
+  },
+  "threadpoolctl": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/threadpoolctl_1643647933166/work"
+  },
+  "aiohttp": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/aiohttp_1753804962438/work"
+  },
+  "dask": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/dask-core_1698445485774/work"
+  },
+  "executing": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/executing_1745502089858/work"
+  },
+  "accelerate": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/accelerate_1666118548313/work"
+  },
+  "filelock": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/filelock_1755216263872/work"
+  },
+  "msgpack": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/msgpack-python_1749813188733/work"
+  },
+  "pyopenssl": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pyopenssl_1747560772891/work"
+  },
+  "packaging": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_1785888127/work"
+  },
+  "pyu2f": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pyu2f_1733738580568/work"
+  },
+  "boto3": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/boto3_1666403663153/work"
+  },
+  "asttokens": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/asttokens_1733250440834/work"
+  },
+  "fonttools": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/fonttools_1755223865520/work"
+  },
+  "idna": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_idna_1776928534/work"
+  },
+  "cloudpickle": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/cloudpickle_1736947526808/work"
+  },
+  "shortuuid": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/shortuuid_1734272317000/work"
+  },
+  "oauthlib": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/oauthlib_1750415243897/work"
+  },
+  "stack-data": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/stack_data_1733569443808/work"
+  },
+  "tensorboard-plugin-wit": {
+    "archive_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/tensorboard-plugin-wit_1641458951060/work/tensorboard_plugin_wit-1.8.1-py3-none-any.whl"
+  },
+  "jupyter-client": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/jupyter_client_1733440914442/work"
+  },
+  "toml": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/toml_1734091811753/work"
+  },
+  "scikit-video": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/scikit-video_1747341405136/work"
+  },
+  "dill": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/dill_1653058582944/work"
+  },
+  "nest-asyncio": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/nest-asyncio_1733325553580/work"
+  },
+  "wcwidth": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/wcwidth_1733231326287/work"
+  },
+  "locket": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/locket_1650660393415/work"
+  },
+  "prompt-toolkit": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/prompt-toolkit_1744724089886/work"
+  },
+  "tqdm": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/tqdm_1662214488106/work"
+  },
+  "s3transfer": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/s3transfer_1692149178344/work"
+  },
+  "six": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_six_1753199211/work"
+  },
+  "yacs": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_yacs_1737043264/work"
+  },
+  "pickleshare": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pickleshare_1733327343728/work"
+  },
+  "imagecodecs": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/imagecodecs_1662930200387/work"
+  },
+  "ipykernel": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/ipykernel_1666723258080/work"
+  },
+  "networkx": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/networkx_1698504735452/work"
+  },
+  "markupsafe": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/markupsafe_1733219680183/work"
+  },
+  "setproctitle": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/setproctitle_1746015869271/work"
+  },
+  "colorama": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/colorama_1733218098505/work"
+  },
+  "pygments": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pygments_1750615794071/work"
+  },
+  "attrs": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/attrs_1741918516150/work"
+  },
+  "traitlets": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/traitlets_1733367359838/work"
+  },
+  "ipython": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/ipython_1701831663892/work"
+  },
+  "cryptography": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/cryptography-split_1706658593956/work"
+  },
+  "iopath": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/iopath_1723846728822/work"
+  },
+  "dataclasses": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/dataclasses_1628958434797/work"
+  },
+  "regex": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/regex_1753984065108/work"
+  },
+  "smmap": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/smmap_1775586922960/work"
+  },
+  "libero": {
+    "dir_info": {
+      "editable": true
+    },
+    "url": "file:///mnt/disk/TaoKeyu/project/libero/LIBERO"
+  },
+  "numcodecs": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/numcodecs_1659408295431/work"
+  },
+  "termcolor": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/termcolor_1662985294144/work"
+  },
+  "datasets": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/datasets_1665795038654/work"
+  },
+  "ptyprocess": {
+    "archive_info": {
+      "hash": "sha256=92c32ff62b5fd8cf325bec5ab90d7be3d2a8ca8c8a3813ff487a8d2002630d1f",
+      "hashes": {
+        "sha256": "92c32ff62b5fd8cf325bec5ab90d7be3d2a8ca8c8a3813ff487a8d2002630d1f"
+      }
+    },
+    "url": "file:///home/conda/feedstock_root/build_artifacts/ptyprocess_1733302279685/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl"
+  },
+  "pillow": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pillow_1666920578599/work"
+  },
+  "fvcore": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/fvcore_1671623667463/work"
+  },
+  "omegaconf": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/omegaconf_1669157093953/work"
+  },
+  "parso": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/parso_1733271261340/work"
+  },
+  "frozenlist": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/frozenlist_1752167142843/work"
+  },
+  "imageio-ffmpeg": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/imageio-ffmpeg_1649960641006/work"
+  },
+  "urllib3": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/urllib3_1718728347128/work"
+  },
+  "cython": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/cython_1666736972566/work"
+  },
+  "bddl": {
+    "archive_info": {},
+    "url": "file:///home/TaoKeyu/.cache/pip/wheels/6d/36/38/b3b4982aa69c78f367e91ba60b94b955963395c2517f9cb05b/bddl-1.0.1-py3-none-any.whl"
+  },
+  "imageio": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/imageio_1663572338894/work"
+  },
+  "pyyaml": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pyyaml_1737454647378/work"
+  },
+  "tabulate": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/tabulate_1733589744265/work"
+  },
+  "tzdata": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/python-tzdata_1742745135198/work"
+  },
+  "aiosignal": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/aiosignal_1751626463503/work"
+  },
+  "shapely": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/shapely_1660800423466/work"
+  },
+  "toolz": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/toolz_1733736030883/work"
+  },
+  "kiwisolver": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/kiwisolver_1725459266648/work"
+  },
+  "cached-property": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/cached_property_1783242827500/work"
+  },
+  "gym": {
+    "archive_info": {},
+    "url": "file:///home/TaoKeyu/.cache/pip/wheels/5f/8a/22/f49b10faf7b836f1cf77483088371828e1d92506c352b91b67/gym-0.25.2-py3-none-any.whl"
+  },
+  "brotli": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/brotli-split_1687884021435/work"
+  },
+  "matplotlib-inline": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/matplotlib-inline_1733416936468/work"
+  },
+  "tomli": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_tomli_1753796677/work"
+  },
+  "requests-oauthlib": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/requests-oauthlib_1733772243268/work"
+  },
+  "cycler": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/cycler_1733332471406/work"
+  },
+  "botocore": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/botocore_1666397492967/work"
+  },
+  "wandb": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/wandb_1665080901245/work"
+  },
+  "sentry-sdk": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/sentry-sdk_1755218887995/work"
+  },
+  "numba": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/numba_1680825376804/work"
+  },
+  "pyasn1-modules": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pyasn1-modules_1743436035994/work"
+  },
+  "aiohappyeyeballs": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/aiohappyeyeballs_1741775197943/work"
+  },
+  "charset-normalizer": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/charset-normalizer_1754767332901/work"
+  },
+  "jmespath": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/jmespath_1733229141657/work"
+  },
+  "pure-eval": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pure_eval_1733569405015/work"
+  },
+  "blinker": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/blinker_1731096409132/work"
+  },
+  "pyasn1": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pyasn1_1733217608156/work"
+  },
+  "r3m": {
+    "archive_info": {},
+    "url": "https://github.com/facebookresearch/r3m/archive/b2334e726887fa0206962d7984c69c5fb09cceab.tar.gz"
+  },
+  "matplotlib": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/matplotlib-suite_1666979095169/work"
+  },
+  "typing-extensions": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1751643513/work"
+  },
+  "cytoolz": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/cytoolz_1734107207199/work"
+  },
+  "exceptiongroup": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/exceptiongroup_1746947292760/work"
+  },
+  "hydra-core": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/hydra-core_1656547002749/work"
+  },
+  "cffi": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/cffi_1695367051161/work"
+  },
+  "pexpect": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pexpect_1733301927746/work"
+  },
+  "rsa": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/rsa_1744825426113/work"
+  },
+  "tensorboard": {
+    "archive_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/tensorboard_1664238338171/work/tensorboard-2.10.1-py3-none-any.whl"
+  },
+  "av": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/av_1666093218134/work"
+  },
+  "pycparser": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pycparser_1733195786/work"
+  },
+  "python-dateutil": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_1751104122/work"
+  },
+  "importlib-metadata": {
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_importlib-metadata_1747934053/work",
+    "dir_info": {}
+  },
+  "zipp": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/zipp_1749421620841/work"
+  },
+  "numpy": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/numpy_1662888870462/work"
+  },
+  "async-timeout": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/async-timeout_1733235340728/work"
+  },
+  "ply": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/ply_1733239724146/work"
+  },
+  "unicodedata2": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/unicodedata2_1736692503055/work"
+  },
+  "pysocks": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pysocks_1733217236728/work"
+  },
+  "tifffile": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/tifffile_1665588749940/work"
+  },
+  "pyparsing": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_1753873557/work"
+  },
+  "werkzeug": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/werkzeug_1733160440960/work"
+  },
+  "diffusion-policy": {
+    "dir_info": {
+      "editable": true
+    },
+    "url": "file:///mnt/disk/TaoKeyu/DP/diffusion_policy"
+  },
+  "partd": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/partd_1715026491486/work"
+  },
+  "portalocker": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/portalocker_1749926718655/work"
+  },
+  "diffusers": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/diffusers_1671577388141/work"
+  },
+  "grpcio": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/grpc-split_1655728589643/work"
+  },
+  "certifi": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/certifi_1754231422783/work/certifi"
+  },
+  "absl-py": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/absl-py_1751547525079/work"
+  },
+  "responses": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/responses_1643839609465/work"
+  },
+  "platformdirs": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_platformdirs_1746710438/work"
+  },
+  "contourpy": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/contourpy_1727293517607/work"
+  },
+  "antlr4-python3-runtime": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/antlr-python-runtime-meta_1638309185939/work"
+  },
+  "requests": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/requests_1755614211359/work"
+  },
+  "decorator": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/decorator_1740384970518/work"
+  },
+  "yarl": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/yarl_1749554822108/work"
+  },
+  "debugpy": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_debugpy_1754523415/work"
+  },
+  "multidict": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/multidict_1751310558090/work"
+  },
+  "xxhash": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/python-xxhash_1740594800419/work"
+  },
+  "fsspec": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/fsspec_1752608696525/work"
+  },
+  "pandas": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pandas_1726878406085/work"
+  },
+  "psutil": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/psutil_1662356159478/work"
+  },
+  "pyzmq": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pyzmq_1755799528447/work"
+  },
+  "einops": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/einops_1646391317704/work"
+  },
+  "google-auth": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/google-auth_1749108257037/work"
+  },
+  "hf-xet": {
+    "dir_info": {},
+    "url": "file:///croot/hf-xet_1755725946166/work"
+  },
+  "google-auth-oauthlib": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/google-auth-oauthlib_1630497468950/work"
+  },
+  "tensorboard-data-server": {
+    "archive_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/tensorboard-data-server_1670043784580/work/tensorboard_data_server-0.6.1-py3-none-manylinux2010_x86_64.whl"
+  },
+  "scikit-image": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/scikit-image_1667117163409/work"
+  },
+  "jedi": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/jedi_1733300866624/work"
+  },
+  "tensorboardx": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/tensorboardx_1654638215170/work"
+  },
+  "gitpython": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/gitpython_1753444155689/work"
+  },
+  "promise": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/promise_1725358037142/work"
+  },
+  "click": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/click_1645238100595/work"
+  },
+  "importlib-resources": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/importlib_resources_1736252299705/work"
+  },
+  "entrypoints": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/entrypoints_1733327148154/work"
+  },
+  "jupyter-core": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/jupyter_core_1748333051527/work"
+  },
+  "pytz": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pytz_1706886791323/work"
+  },
+  "pymunk": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/pymunk_1667249937494/work"
+  },
+  "robosuite": {
+    "archive_info": {},
+    "url": "file:///tmp/robosuite-1.4.0-py3-none-any.whl"
+  },
+  "tornado": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/tornado_1754731992698/work"
+  },
+  "h5py": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/h5py_1666830834012/work"
+  },
+  "markdown": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/markdown_1750360292101/work"
+  },
+  "propcache": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/propcache_1744524932661/work"
+  },
+  "sip": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/sip_1697300422453/work"
+  },
+  "cachetools": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/cachetools_1740094013202/work"
+  },
+  "gitdb": {
+    "dir_info": {},
+    "url": "file:///home/conda/feedstock_root/build_artifacts/gitdb_1735887193964/work"
+  }
+}

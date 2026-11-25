@@ -1,0 +1,13 @@
+{
+  "pi0_python": "/absolute/path/to/VTR/runtime/envs/vtr_pi0/bin/python",
+  "dp_python": "/absolute/path/to/VTR/runtime/envs/vtr_dp/bin/python",
+  "fastwam_python": "/absolute/path/to/VTR/runtime/envs/vtr_fastwam/bin/python",
+  "pi0_libero_checkpoint": "weights/pi0_libero",
+  "pi0_metaworld_checkpoint": "weights/pi0_metaworld",
+  "pi0_base": "weights/pi0_base",
+  "pi0_root": "/mnt/disk/TaoKeyu/VTR/Π0",
+  "pi0_tokenizer": "weights/paligemma_tokenizer",
+  "dp_libero_checkpoint": "weights/dp_libero/checkpoints/latest.ckpt",
+  "dp_metaworld_checkpoint": "weights/dp_metaworld/checkpoints/latest.ckpt",
+  "fastwam_checkpoint": "weights/fastwam"
+}

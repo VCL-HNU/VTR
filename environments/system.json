@@ -1,0 +1,13 @@
+{
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.29",
+  "machine": "x86_64",
+  "executables": {
+    "nvidia-smi": "/usr/bin/nvidia-smi",
+    "xvfb-run": "/usr/bin/xvfb-run",
+    "Xvfb": "/usr/bin/Xvfb",
+    "xauth": "/usr/bin/xauth",
+    "ffmpeg": null,
+    "taskset": "/usr/bin/taskset"
+  },
+  "gpu": "index, name, driver_version\n0, NVIDIA RTX A6000, 570.133.20\n1, NVIDIA RTX A6000, 570.133.20\n2, NVIDIA RTX A6000, 570.133.20\n3, NVIDIA RTX A6000, 570.133.20\n4, NVIDIA RTX A6000, 570.133.20\n5, NVIDIA RTX A6000, 570.133.20\n6, NVIDIA RTX A6000, 570.133.20\n7, NVIDIA RTX A6000, 570.133.20\n"
+}

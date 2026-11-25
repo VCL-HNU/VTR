@@ -1,0 +1,1162 @@
+{
+  "libero_spatial/task_08": {
+    "threshold": 0.04831490742880824,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.04831490742880824,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 319,
+      "peak_height_mean": 3.667547838750118,
+      "peak_height_std": 3.1804191403790587,
+      "peak_height_min": 0.0020306945943069366,
+      "peak_height_max": 15.384483052978748,
+      "peak_height_p5": 0.04831490742880824,
+      "peak_height_p10": 0.17408437567422438,
+      "peak_height_p25": 0.86839692231099,
+      "peak_height_p50": 3.0061623199811747,
+      "peak_height_p75": 5.940022052809097,
+      "peak_height_p90": 8.056263259515886
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_spatial/task_06": {
+    "threshold": 0.10011973050440569,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.10011973050440569,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 340,
+      "peak_height_mean": 2.579084095618342,
+      "peak_height_std": 2.289365349561518,
+      "peak_height_min": 0.007026483003038209,
+      "peak_height_max": 12.895447042449366,
+      "peak_height_p5": 0.10011973050440569,
+      "peak_height_p10": 0.210123241581568,
+      "peak_height_p25": 0.6524030264830518,
+      "peak_height_p50": 2.0003048166988737,
+      "peak_height_p75": 3.958272847206194,
+      "peak_height_p90": 5.714232675238525
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_spatial/task_02": {
+    "threshold": 0.08484463956484344,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.08484463956484344,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 270,
+      "peak_height_mean": 3.5059717837026483,
+      "peak_height_std": 3.4252051143056192,
+      "peak_height_min": 0.0013468362889099694,
+      "peak_height_max": 23.183002968616783,
+      "peak_height_p5": 0.08484463956484344,
+      "peak_height_p10": 0.26302501156602087,
+      "peak_height_p25": 0.9189542705071432,
+      "peak_height_p50": 2.6232527573728315,
+      "peak_height_p75": 5.03647132149419,
+      "peak_height_p90": 8.134249847709938
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_spatial/task_04": {
+    "threshold": 0.04719688539726459,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.04719688539726459,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 367,
+      "peak_height_mean": 3.43809726128974,
+      "peak_height_std": 3.49247103975569,
+      "peak_height_min": 0.0001284554251963499,
+      "peak_height_max": 14.171413726459416,
+      "peak_height_p5": 0.04719688539726459,
+      "peak_height_p10": 0.1355463236010106,
+      "peak_height_p25": 0.604362773591534,
+      "peak_height_p50": 2.328520818557113,
+      "peak_height_p75": 5.238651387527597,
+      "peak_height_p90": 8.809897887871815
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_spatial/task_09": {
+    "threshold": 0.06616753779688551,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.06616753779688551,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 347,
+      "peak_height_mean": 4.142590920173982,
+      "peak_height_std": 3.6333390869554996,
+      "peak_height_min": 0.0009347393867926712,
+      "peak_height_max": 19.312552190312452,
+      "peak_height_p5": 0.06616753779688551,
+      "peak_height_p10": 0.21250463068003497,
+      "peak_height_p25": 0.7730686239561333,
+      "peak_height_p50": 3.431913388606178,
+      "peak_height_p75": 6.73869290310523,
+      "peak_height_p90": 9.253723102880624
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_spatial/task_03": {
+    "threshold": 0.35621156290603223,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.35621156290603223,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 304,
+      "peak_height_mean": 3.136373990719504,
+      "peak_height_std": 2.192757275391587,
+      "peak_height_min": 0.007256781379894051,
+      "peak_height_max": 12.376650344167114,
+      "peak_height_p5": 0.35621156290603223,
+      "peak_height_p10": 0.5584414141952522,
+      "peak_height_p25": 1.379612019863588,
+      "peak_height_p50": 2.7528378058349112,
+      "peak_height_p75": 4.56363966950682,
+      "peak_height_p90": 5.921281065127812
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_spatial/task_01": {
+    "threshold": 0.050120148009421155,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.050120148009421155,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 378,
+      "peak_height_mean": 2.2880861781807056,
+      "peak_height_std": 2.4726718226661406,
+      "peak_height_min": 0.0005628795776679851,
+      "peak_height_max": 14.91828192968848,
+      "peak_height_p5": 0.050120148009421155,
+      "peak_height_p10": 0.10365043209497671,
+      "peak_height_p25": 0.357405130689199,
+      "peak_height_p50": 1.4792314261161437,
+      "peak_height_p75": 3.5484589467917544,
+      "peak_height_p90": 5.023271608856362
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_spatial/task_00": {
+    "threshold": 0.12824413422527067,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.12824413422527067,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 313,
+      "peak_height_mean": 3.9877182254095445,
+      "peak_height_std": 2.966699595087652,
+      "peak_height_min": 0.009247655362646157,
+      "peak_height_max": 13.811883964334026,
+      "peak_height_p5": 0.12824413422527067,
+      "peak_height_p10": 0.43886922925343874,
+      "peak_height_p25": 1.5870713449527791,
+      "peak_height_p50": 3.496153405747755,
+      "peak_height_p75": 5.703131711327831,
+      "peak_height_p90": 8.105257989794765
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_spatial/task_07": {
+    "threshold": 0.035665672320022795,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.035665672320022795,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 313,
+      "peak_height_mean": 3.59948912823097,
+      "peak_height_std": 4.157485396651599,
+      "peak_height_min": 0.002218971864140329,
+      "peak_height_max": 19.52559959329072,
+      "peak_height_p5": 0.035665672320022795,
+      "peak_height_p10": 0.14717370666283128,
+      "peak_height_p25": 0.5164259557049533,
+      "peak_height_p50": 1.9626960371961815,
+      "peak_height_p75": 4.93605478565164,
+      "peak_height_p90": 9.911992030200341
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_spatial/task_05": {
+    "threshold": 0.10763247527370955,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.10763247527370955,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 320,
+      "peak_height_mean": 3.5645773759903845,
+      "peak_height_std": 2.994207096792956,
+      "peak_height_min": 0.012436299627296421,
+      "peak_height_max": 16.35396955854938,
+      "peak_height_p5": 0.10763247527370955,
+      "peak_height_p10": 0.3938555167132269,
+      "peak_height_p25": 1.2708793263157694,
+      "peak_height_p50": 2.942153443895621,
+      "peak_height_p75": 5.165705972537005,
+      "peak_height_p90": 7.495699864614235
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_08": {
+    "threshold": 0.22813747609862142,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/put_the_bowl_on_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.22813747609862142,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 249,
+      "peak_height_mean": 3.3922382129389415,
+      "peak_height_std": 2.8770317971328057,
+      "peak_height_min": 0.028068783495001526,
+      "peak_height_max": 16.694929929510906,
+      "peak_height_p5": 0.22813747609862142,
+      "peak_height_p10": 0.6486265786926595,
+      "peak_height_p25": 1.309100610165025,
+      "peak_height_p50": 2.4687535707289783,
+      "peak_height_p75": 4.751514493706626,
+      "peak_height_p90": 7.3305928534572065
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_06": {
+    "threshold": 0.1177135017300092,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/put_the_cream_cheese_in_the_bowl_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.1177135017300092,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 288,
+      "peak_height_mean": 4.071659538717373,
+      "peak_height_std": 3.4757065138815277,
+      "peak_height_min": 0.00034561622000950365,
+      "peak_height_max": 17.162337076645752,
+      "peak_height_p5": 0.1177135017300092,
+      "peak_height_p10": 0.31413515898815486,
+      "peak_height_p25": 1.306418870522569,
+      "peak_height_p50": 3.4158721906379235,
+      "peak_height_p75": 5.9999076480832825,
+      "peak_height_p90": 8.550257162867046
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_02": {
+    "threshold": 0.02709870177371343,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/put_the_wine_bottle_on_top_of_the_cabinet_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.02709870177371343,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 251,
+      "peak_height_mean": 3.5766892612849865,
+      "peak_height_std": 3.9386535784789443,
+      "peak_height_min": 0.0038971827427438654,
+      "peak_height_max": 17.784406596063057,
+      "peak_height_p5": 0.02709870177371343,
+      "peak_height_p10": 0.08849058387020392,
+      "peak_height_p25": 0.42476691693665103,
+      "peak_height_p50": 1.9492874465154664,
+      "peak_height_p75": 5.615792352288956,
+      "peak_height_p90": 8.884585184824225
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_04": {
+    "threshold": 0.05815559109568299,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/put_the_bowl_on_top_of_the_cabinet_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.05815559109568299,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 277,
+      "peak_height_mean": 2.7323539779564148,
+      "peak_height_std": 3.0614428057889134,
+      "peak_height_min": 0.0029261715887187734,
+      "peak_height_max": 19.325498005401826,
+      "peak_height_p5": 0.05815559109568299,
+      "peak_height_p10": 0.13968067428561284,
+      "peak_height_p25": 0.7457182223903231,
+      "peak_height_p50": 1.91624149847868,
+      "peak_height_p75": 3.549928438431806,
+      "peak_height_p90": 5.8865221660133145
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_09": {
+    "threshold": 0.03606959344127532,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/put_the_wine_bottle_on_the_rack_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.03606959344127532,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 454,
+      "peak_height_mean": 1.95003530950999,
+      "peak_height_std": 2.0959171762542805,
+      "peak_height_min": 0.0011987637202999224,
+      "peak_height_max": 13.521260441340164,
+      "peak_height_p5": 0.03606959344127532,
+      "peak_height_p10": 0.09841241169074683,
+      "peak_height_p25": 0.3840194138900501,
+      "peak_height_p50": 1.2377966330483714,
+      "peak_height_p75": 2.7997502334910545,
+      "peak_height_p90": 4.498287088613465
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_03": {
+    "threshold": 0.08431562466023337,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/open_the_top_drawer_and_put_the_bowl_inside_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.08431562466023337,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 553,
+      "peak_height_mean": 2.4442192311843813,
+      "peak_height_std": 2.7287719521465457,
+      "peak_height_min": 0.0035821018141390937,
+      "peak_height_max": 19.68593857861623,
+      "peak_height_p5": 0.08431562466023337,
+      "peak_height_p10": 0.16691367947726193,
+      "peak_height_p25": 0.44782103267417384,
+      "peak_height_p50": 1.337135790015985,
+      "peak_height_p75": 3.7799432304605745,
+      "peak_height_p90": 6.364519909282082
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_01": {
+    "threshold": 0.09555986829642207,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/put_the_bowl_on_the_stove_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.09555986829642207,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 240,
+      "peak_height_mean": 3.229470907653801,
+      "peak_height_std": 3.1266995867961116,
+      "peak_height_min": 0.013842869265893398,
+      "peak_height_max": 17.009265880447842,
+      "peak_height_p5": 0.09555986829642207,
+      "peak_height_p10": 0.24225618967130808,
+      "peak_height_p25": 1.0191707026761647,
+      "peak_height_p50": 2.4435362506070977,
+      "peak_height_p75": 4.476941721798656,
+      "peak_height_p90": 6.543702337792253
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_00": {
+    "threshold": 0.04741513538108677,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/open_the_middle_drawer_of_the_cabinet_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.04741513538108677,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 321,
+      "peak_height_mean": 2.4629187563056245,
+      "peak_height_std": 2.82012031494366,
+      "peak_height_min": 0.0008727624152911062,
+      "peak_height_max": 14.171209724894638,
+      "peak_height_p5": 0.04741513538108677,
+      "peak_height_p10": 0.08710529058143024,
+      "peak_height_p25": 0.3267675213418286,
+      "peak_height_p50": 1.1349301967316308,
+      "peak_height_p75": 3.9349988263681404,
+      "peak_height_p90": 6.78715670181138
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_07": {
+    "threshold": 0.008161112564219053,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/turn_on_the_stove_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.008161112564219053,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 208,
+      "peak_height_mean": 2.710297234580077,
+      "peak_height_std": 3.610587777663101,
+      "peak_height_min": 0.0003830878049324582,
+      "peak_height_max": 20.165229402097182,
+      "peak_height_p5": 0.008161112564219053,
+      "peak_height_p10": 0.031229089179249495,
+      "peak_height_p25": 0.18164022785680345,
+      "peak_height_p50": 1.2572456291908756,
+      "peak_height_p75": 4.015304489733669,
+      "peak_height_p90": 6.873408349675565
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_goal/task_05": {
+    "threshold": 0.029316586939944322,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_goal/push_the_plate_to_the_front_of_the_stove_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.029316586939944322,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 406,
+      "peak_height_mean": 1.3260650119227586,
+      "peak_height_std": 1.7221461300177001,
+      "peak_height_min": 0.0013855548763821446,
+      "peak_height_max": 13.098375938260748,
+      "peak_height_p5": 0.029316586939944322,
+      "peak_height_p10": 0.06044414112632168,
+      "peak_height_p25": 0.2635740370524724,
+      "peak_height_p50": 0.6345946600200847,
+      "peak_height_p75": 1.7196228978256318,
+      "peak_height_p90": 3.406236127928784
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_08": {
+    "threshold": 0.020690194350237872,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.020690194350237872,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 819,
+      "peak_height_mean": 2.1555221089170793,
+      "peak_height_std": 2.889090454992698,
+      "peak_height_min": 0.001361882573066353,
+      "peak_height_max": 16.613127940974827,
+      "peak_height_p5": 0.020690194350237872,
+      "peak_height_p10": 0.063160187592813,
+      "peak_height_p25": 0.28263281379837846,
+      "peak_height_p50": 1.0291035163839517,
+      "peak_height_p75": 2.694427489583692,
+      "peak_height_p90": 6.550354285072609
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_06": {
+    "threshold": 0.02375169719936281,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.02375169719936281,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 517,
+      "peak_height_mean": 3.5134875363247784,
+      "peak_height_std": 3.6838735590912153,
+      "peak_height_min": 0.00013291032249890256,
+      "peak_height_max": 15.778878536616316,
+      "peak_height_p5": 0.02375169719936281,
+      "peak_height_p10": 0.09428575593184334,
+      "peak_height_p25": 0.4959913226377406,
+      "peak_height_p50": 2.166558440640208,
+      "peak_height_p75": 5.4024571136781905,
+      "peak_height_p90": 9.600716518599766
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_02": {
+    "threshold": 0.023640975071467098,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.023640975071467098,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 582,
+      "peak_height_mean": 2.6350630259804206,
+      "peak_height_std": 3.1521270247639155,
+      "peak_height_min": 9.930878512420804e-05,
+      "peak_height_max": 17.504871258446446,
+      "peak_height_p5": 0.023640975071467098,
+      "peak_height_p10": 0.08249076850237529,
+      "peak_height_p25": 0.38030379384697444,
+      "peak_height_p50": 1.5679864940139865,
+      "peak_height_p75": 3.4983127842100146,
+      "peak_height_p90": 6.832563998741427
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_04": {
+    "threshold": 0.04863819708773809,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.04863819708773809,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 596,
+      "peak_height_mean": 2.6786017121356553,
+      "peak_height_std": 3.34352742189718,
+      "peak_height_min": 0.0010314232801995615,
+      "peak_height_max": 19.104751031528714,
+      "peak_height_p5": 0.04863819708773809,
+      "peak_height_p10": 0.10194153482645163,
+      "peak_height_p25": 0.46802386150968145,
+      "peak_height_p50": 1.3788726709532693,
+      "peak_height_p75": 3.4321296087918443,
+      "peak_height_p90": 7.432022362427362
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_09": {
+    "threshold": 0.045006848829969574,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.045006848829969574,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 763,
+      "peak_height_mean": 2.5585614483288506,
+      "peak_height_std": 2.8894867948885934,
+      "peak_height_min": 0.0005107877738002031,
+      "peak_height_max": 16.420276827680993,
+      "peak_height_p5": 0.045006848829969574,
+      "peak_height_p10": 0.09969361781758153,
+      "peak_height_p25": 0.45006689605072125,
+      "peak_height_p50": 1.5015570032828798,
+      "peak_height_p75": 3.900306841698313,
+      "peak_height_p90": 6.229319950909801
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_03": {
+    "threshold": 0.0379078566444111,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.0379078566444111,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 561,
+      "peak_height_mean": 2.416111777063135,
+      "peak_height_std": 2.7148002381946625,
+      "peak_height_min": 0.0009539269086822344,
+      "peak_height_max": 14.553007793942724,
+      "peak_height_p5": 0.0379078566444111,
+      "peak_height_p10": 0.06686274395691427,
+      "peak_height_p25": 0.2862906635560911,
+      "peak_height_p50": 1.2801098397518178,
+      "peak_height_p75": 3.8756674127695376,
+      "peak_height_p90": 6.678478731040169
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_01": {
+    "threshold": 0.03580436080213012,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.03580436080213012,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 631,
+      "peak_height_mean": 2.5057516511332723,
+      "peak_height_std": 2.751720871777845,
+      "peak_height_min": 0.0008416430538709108,
+      "peak_height_max": 19.61093703744259,
+      "peak_height_p5": 0.03580436080213012,
+      "peak_height_p10": 0.11017848002144781,
+      "peak_height_p25": 0.4349455077881448,
+      "peak_height_p50": 1.5469456007272342,
+      "peak_height_p75": 3.7494876855080825,
+      "peak_height_p90": 6.1067946568676845
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_00": {
+    "threshold": 0.032956077810093555,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.032956077810093555,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 680,
+      "peak_height_mean": 3.4817484093979547,
+      "peak_height_std": 3.611802192561495,
+      "peak_height_min": 0.0010999432308835821,
+      "peak_height_max": 20.378181321341412,
+      "peak_height_p5": 0.032956077810093555,
+      "peak_height_p10": 0.1135429705693646,
+      "peak_height_p25": 0.5204541663493725,
+      "peak_height_p50": 2.3226929222637764,
+      "peak_height_p75": 5.419980806559732,
+      "peak_height_p90": 8.339510472458981
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_07": {
+    "threshold": 0.05746441768270857,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.05746441768270857,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 653,
+      "peak_height_mean": 3.0842023095481657,
+      "peak_height_std": 3.673168742232853,
+      "peak_height_min": 0.00045554244228185325,
+      "peak_height_max": 22.414595201589233,
+      "peak_height_p5": 0.05746441768270857,
+      "peak_height_p10": 0.12130062560954684,
+      "peak_height_p25": 0.47777955463047306,
+      "peak_height_p50": 1.8135203135162383,
+      "peak_height_p75": 4.4356983728156445,
+      "peak_height_p90": 7.176837297838828
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_10/task_05": {
+    "threshold": 0.028456726510384556,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_10/STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.028456726510384556,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 371,
+      "peak_height_mean": 3.8574133261442407,
+      "peak_height_std": 4.3908925635173,
+      "peak_height_min": 0.0003441958548426882,
+      "peak_height_max": 18.168570252769143,
+      "peak_height_p5": 0.028456726510384556,
+      "peak_height_p10": 0.09208882837986465,
+      "peak_height_p25": 0.3848681874630735,
+      "peak_height_p50": 2.0668853327453185,
+      "peak_height_p75": 6.217590979778472,
+      "peak_height_p90": 10.254423364088467
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_08": {
+    "threshold": 0.0203002476805251,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.0203002476805251,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 448,
+      "peak_height_mean": 2.546514210993205,
+      "peak_height_std": 3.240176240437489,
+      "peak_height_min": 0.00024678236535891074,
+      "peak_height_max": 12.36275188345058,
+      "peak_height_p5": 0.0203002476805251,
+      "peak_height_p10": 0.0527614135186866,
+      "peak_height_p25": 0.2346704872223615,
+      "peak_height_p50": 0.7387081110288118,
+      "peak_height_p75": 4.285098655256809,
+      "peak_height_p90": 8.308082915308088
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_06": {
+    "threshold": 0.019436647955300757,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_butter_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.019436647955300757,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 411,
+      "peak_height_mean": 2.7225119152194526,
+      "peak_height_std": 3.1495568656325355,
+      "peak_height_min": 0.00027533778572319534,
+      "peak_height_max": 15.097944914514809,
+      "peak_height_p5": 0.019436647955300757,
+      "peak_height_p10": 0.04440324602743573,
+      "peak_height_p25": 0.27154779326210665,
+      "peak_height_p50": 1.2050506207487572,
+      "peak_height_p75": 4.6391566590985445,
+      "peak_height_p90": 7.388342613595219
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_02": {
+    "threshold": 0.052561263118990106,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.052561263118990106,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 339,
+      "peak_height_mean": 3.62876592080165,
+      "peak_height_std": 3.345004657883057,
+      "peak_height_min": 0.0015873067387630613,
+      "peak_height_max": 16.396698425591822,
+      "peak_height_p5": 0.052561263118990106,
+      "peak_height_p10": 0.14266218981759526,
+      "peak_height_p25": 0.6887524077817986,
+      "peak_height_p50": 2.8759107475463814,
+      "peak_height_p75": 5.439750154385767,
+      "peak_height_p90": 8.597912704504465
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_04": {
+    "threshold": 0.014457070942081707,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_ketchup_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.014457070942081707,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 396,
+      "peak_height_mean": 3.3938311794621243,
+      "peak_height_std": 3.4786491019369916,
+      "peak_height_min": 6.665338518274666e-05,
+      "peak_height_max": 14.68519391684478,
+      "peak_height_p5": 0.014457070942081707,
+      "peak_height_p10": 0.039030352635087695,
+      "peak_height_p25": 0.23237757954024252,
+      "peak_height_p50": 2.3519439300452234,
+      "peak_height_p75": 5.8355912271138,
+      "peak_height_p90": 8.898967017650225
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_09": {
+    "threshold": 0.03495958767555063,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.03495958767555063,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 368,
+      "peak_height_mean": 3.078217416542091,
+      "peak_height_std": 3.0316072152504754,
+      "peak_height_min": 0.0005079750737344568,
+      "peak_height_max": 13.705721463393418,
+      "peak_height_p5": 0.03495958767555063,
+      "peak_height_p10": 0.08111150444245983,
+      "peak_height_p25": 0.39264688006600723,
+      "peak_height_p50": 2.0485760497513446,
+      "peak_height_p75": 4.800083946220464,
+      "peak_height_p90": 7.699855970460722
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_03": {
+    "threshold": 0.07317391025998675,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.07317391025998675,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 393,
+      "peak_height_mean": 3.1021397829151445,
+      "peak_height_std": 2.9899635929146298,
+      "peak_height_min": 0.0010089010962133216,
+      "peak_height_max": 17.45780157682417,
+      "peak_height_p5": 0.07317391025998675,
+      "peak_height_p10": 0.1494876628503818,
+      "peak_height_p25": 0.6218522791283085,
+      "peak_height_p50": 2.2651243166237407,
+      "peak_height_p75": 4.826876257950235,
+      "peak_height_p90": 7.5775238728046945
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_01": {
+    "threshold": 0.04109303739156935,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.04109303739156935,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 383,
+      "peak_height_mean": 2.6552408722515795,
+      "peak_height_std": 2.6684273772759344,
+      "peak_height_min": 0.0015096073771516672,
+      "peak_height_max": 12.94369042856937,
+      "peak_height_p5": 0.04109303739156935,
+      "peak_height_p10": 0.08792285730966753,
+      "peak_height_p25": 0.32894066374849906,
+      "peak_height_p50": 1.8464729350109508,
+      "peak_height_p75": 4.4136830551292725,
+      "peak_height_p90": 6.562492321910176
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_00": {
+    "threshold": 0.032866521040335606,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.032866521040335606,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 406,
+      "peak_height_mean": 2.9818947292281455,
+      "peak_height_std": 3.01933842300419,
+      "peak_height_min": 0.0006764419967346669,
+      "peak_height_max": 12.804159407218577,
+      "peak_height_p5": 0.032866521040335606,
+      "peak_height_p10": 0.07522512491386468,
+      "peak_height_p25": 0.39534720506015353,
+      "peak_height_p50": 1.9315986918793921,
+      "peak_height_p75": 4.788514268577716,
+      "peak_height_p90": 7.416911223168156
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_07": {
+    "threshold": 0.017890209028049688,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_milk_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.017890209028049688,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 362,
+      "peak_height_mean": 3.29543029504212,
+      "peak_height_std": 3.4758722628585543,
+      "peak_height_min": 0.001118523951585182,
+      "peak_height_max": 16.035469958945598,
+      "peak_height_p5": 0.017890209028049688,
+      "peak_height_p10": 0.06932094495977736,
+      "peak_height_p25": 0.2582050137813763,
+      "peak_height_p50": 1.7794544484757857,
+      "peak_height_p75": 5.8178340164317754,
+      "peak_height_p90": 8.775844580893565
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  },
+  "libero_object/task_05": {
+    "threshold": 0.040504270863922186,
+    "config": {
+      "fps": 20.0,
+      "min_distance": 10,
+      "smoothing_window": 11,
+      "polynomial_order": 3
+    },
+    "max_horizon": 50,
+    "demonstrations": "/mnt/disk/TaoKeyu/DP/liberodata/libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket_demo.hdf5.zarr.zip",
+    "calibration": {
+      "threshold": 0.040504270863922186,
+      "percentile": 5.0,
+      "num_episodes_analyzed": 50,
+      "num_episodes_skipped_short": 0,
+      "num_segments_analyzed": 377,
+      "peak_height_mean": 3.1090593505424904,
+      "peak_height_std": 3.2311466484845037,
+      "peak_height_min": 0.0008165283836021331,
+      "peak_height_max": 17.957893265115434,
+      "peak_height_p5": 0.040504270863922186,
+      "peak_height_p10": 0.09959359870532225,
+      "peak_height_p25": 0.4115142306145252,
+      "peak_height_p50": 1.8965677491579918,
+      "peak_height_p75": 5.18803124799528,
+      "peak_height_p90": 8.209878717142116
+    },
+    "signal": "cumulative_delta_xyz_axis_angle"
+  }
+}

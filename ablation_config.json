@@ -1,0 +1,64 @@
+{
+  "description": "50-15-5、阈值0.75/1.25、EWMA=.50/.12、首段默认；完整VTR与三个消融共用基础参数。",
+  "aliases": {
+    "ablation_vtr": "pi0_libero_vtr",
+    "ablation_single_ewma": "pi0_libero_ablation_single_ewma",
+    "ablation_no_lookahead": "pi0_libero_ablation_without_lookahead_truncation",
+    "ablation_no_mapping": "pi0_libero_ablation_without_dynamic_chunk_size_mapping"
+  },
+  "parameters_source": "ablation_config.json:shared,dual_ewma,single_ewma",
+  "default_threads": 1,
+  "shared": {
+    "coarse_horizon": 50,
+    "fine_horizon_max": 15,
+    "adaptive_horizon_high": 50,
+    "minimum_execution_length": 5,
+    "first_chunk_length": null,
+    "first_chunk_max_length": null,
+    "enter_ratio": 0.75,
+    "exit_ratio": 1.25,
+    "enter_confirm": 3,
+    "exit_confirm": 4,
+    "horizon_smoothing": 1.0,
+    "max_horizon_change": 10,
+    "warmup_queries": 0,
+    "seed": 7,
+    "episodes_per_task": 50
+  },
+  "dual_ewma": {
+    "alpha_fast": 0.5,
+    "alpha_slow": 0.12
+  },
+  "single_ewma": {
+    "alpha": 0.6
+  },
+  "base_profile": "pi0_libero_vtr",
+  "max_steps": {
+    "libero_spatial": 220,
+    "libero_object": 280,
+    "libero_goal": 300,
+    "libero_10": 520
+  },
+  "variants": {
+    "full": {
+      "runtime": "code/frozen/pi0_tau075125",
+      "state": "state2",
+      "evaluator": "run_libero_state_chunk.py"
+    },
+    "single_ewma": {
+      "runtime": "code/frozen/single_ewma",
+      "state": "state",
+      "evaluator": "run_libero_state_chunk.py"
+    },
+    "without_lookahead_truncation": {
+      "runtime": "code/frozen/without_lookahead_truncation",
+      "state": "state",
+      "evaluator": "run_libero_state_chunk.py"
+    },
+    "without_dynamic_chunk_size_mapping": {
+      "runtime": "code/frozen/without_dynamic_chunk_size_mapping",
+      "state": "state",
+      "evaluator": "run_libero_state_chunk.py"
+    }
+  }
+}

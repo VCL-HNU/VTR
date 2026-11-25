@@ -1,0 +1,171 @@
+[
+  {
+    "id": "dp_libero_fixed20",
+    "family": "dp",
+    "benchmark": "libero",
+    "options": {},
+    "note": "",
+    "status": "configured"
+  },
+  {
+    "id": "dp_libero_vtr",
+    "family": "dp",
+    "benchmark": "libero",
+    "options": {},
+    "note": "",
+    "status": "configured"
+  },
+  {
+    "id": "fastwam_libero_fixed30",
+    "family": "fastwam",
+    "benchmark": "libero",
+    "options": {},
+    "note": "",
+    "status": "configured"
+  },
+  {
+    "id": "fastwam_libero_vtr",
+    "family": "fastwam",
+    "benchmark": "libero",
+    "options": {},
+    "note": "",
+    "status": "configured"
+  },
+  {
+    "id": "pi0_metaworld_fixed50",
+    "family": "pi0",
+    "benchmark": "metaworld",
+    "options": {},
+    "note": "原生固定50步，40回合/任务，seed=1000。",
+    "status": "configured"
+  },
+  {
+    "id": "pi0_metaworld_vtr",
+    "family": "pi0",
+    "benchmark": "metaworld",
+    "options": {
+      "scheduler": {
+        "native_horizon": 50,
+        "h_min": 5,
+        "fine_horizon_max": 5,
+        "adaptive_horizon_high": 50,
+        "adaptive_horizon_quantum": 5,
+        "horizon_smoothing": 1.0,
+        "max_horizon_change": 10,
+        "alpha_fast": 0.5,
+        "alpha_slow": 0.12,
+        "enter_ratio": 0.7,
+        "enter_confirm": 3,
+        "exit_ratio": 1.25,
+        "exit_confirm": 4,
+        "warmup_queries": 0
+      }
+    },
+    "note": "50–5–5，动态范围5–50，EWMA=.50/.12，阈值.70/1.25，确认3/4；第28000步权重。",
+    "status": "configured"
+  },
+  {
+    "id": "dp_metaworld_fixed20",
+    "family": "dp",
+    "benchmark": "metaworld",
+    "options": {},
+    "note": "固定20步，40回合/任务，seed=1000。",
+    "status": "configured"
+  },
+  {
+    "id": "dp_metaworld_vtr",
+    "family": "dp",
+    "benchmark": "metaworld",
+    "options": {},
+    "note": "实际20–10–10、阈值0.65/1.20、确认3/3、训练动作标定v_ref=1.659994；不是20–10–5。",
+    "status": "configured"
+  },
+  {
+    "id": "pi0_libero_fixed50",
+    "family": "pi0",
+    "benchmark": "libero",
+    "options": {},
+    "note": "",
+    "status": "configured"
+  },
+  {
+    "id": "pi0_libero_pace",
+    "family": "pi0",
+    "benchmark": "libero",
+    "options": {},
+    "note": "本地为LIBERO delta动作适配版本，使用归档每任务标定阈值。",
+    "status": "configured"
+  },
+  {
+    "id": "pi0_libero_autohorizon",
+    "family": "pi0",
+    "benchmark": "libero",
+    "options": {},
+    "note": "",
+    "status": "configured"
+  },
+  {
+    "id": "pi0_libero_aac",
+    "family": "pi0",
+    "benchmark": "libero",
+    "options": {},
+    "note": "8条采样轨迹，sample batch=8，前缀2–50，运动阈值0.2。",
+    "status": "configured"
+  },
+  {
+    "id": "pi0_libero_vtr",
+    "family": "pi0",
+    "benchmark": "libero",
+    "options": {
+      "libero_base_config": "ablation_config.json",
+      "variant": "full"
+    },
+    "note": "50-15-5，阈值0.75/1.25，EWMA=.50/.12，首段默认，seed=7。",
+    "status": "configured"
+  },
+  {
+    "id": "pi0_libero_timing",
+    "family": "pi0",
+    "benchmark": "libero",
+    "kind": "matched_timing",
+    "options": {},
+    "status": "configured",
+    "note": "必须在空闲NVIDIA RTX A6000上独占运行；同一常驻π₀模型轮换计时H50/PACE/AutoHorizon/AAC/VTR；VTR使用当前公共配置。"
+  },
+  {
+    "id": "pi0_libero_ablation_single_ewma",
+    "family": "pi0",
+    "benchmark": "libero",
+    "options": {
+      "libero_base_config": "ablation_config.json",
+      "variant": "single_ewma"
+    },
+    "note": "基于当前π₀ LIBERO VTR配置，公共参数一致。仅替换为既有单EWMA检测器，alpha=.60。",
+    "status": "configured",
+    "base_profile": "pi0_libero_vtr"
+  },
+  {
+    "id": "pi0_libero_ablation_without_lookahead_truncation",
+    "family": "pi0",
+    "benchmark": "libero",
+    "options": {
+      "libero_base_config": "ablation_config.json",
+      "variant": "without_lookahead_truncation"
+    },
+    "note": "基于当前π₀ LIBERO VTR配置，公共参数一致。沿用既有无截断实现，同时关闭预测前瞻与执行期事件截断。",
+    "status": "configured",
+    "base_profile": "pi0_libero_vtr"
+  },
+  {
+    "id": "pi0_libero_ablation_without_dynamic_chunk_size_mapping",
+    "family": "pi0",
+    "benchmark": "libero",
+    "options": {
+      "libero_base_config": "ablation_config.json",
+      "variant": "without_dynamic_chunk_size_mapping"
+    },
+    "note": "基于当前π₀ LIBERO VTR配置，公共参数一致。仅将动态映射替换为coarse50/fine15两档，保留检测及截断。",
+    "status": "configured",
+    "base_profile": "pi0_libero_vtr"
+  }
+]

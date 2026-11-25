@@ -1,0 +1,18 @@
+{
+  "v_ref": 1.0756503694231587,
+  "sigma_d": 0.1303978329989611,
+  "alpha_fast": 0.45,
+  "alpha_slow": 0.12,
+  "window": 16,
+  "sample_count": 4203,
+  "decoder_signature": {
+    "representation": "delta",
+    "dt": 1.0,
+    "translation_indices": [
+      0,
+      1,
+      2
+    ]
+  },
+  "source": "physical-intelligence/libero@a4336d589d589045d1c56423ffdf3b88a0e19b1f train task=13"
+}

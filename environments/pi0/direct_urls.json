@@ -1,0 +1,24 @@
+{
+  "lerobot": {
+    "dir_info": {
+      "editable": true
+    },
+    "url": "file:///mnt/disk/TaoKeyu/%CE%A00/lerobot"
+  },
+  "pip": {
+    "dir_info": {},
+    "url": "file:///home/task_178792879927882/croot/pip_1787928831568/work"
+  },
+  "state-action-chunk": {
+    "dir_info": {
+      "editable": true
+    },
+    "url": "file:///mnt/disk/TaoKeyu/state/state"
+  },
+  "transformers": {
+    "dir_info": {
+      "editable": true
+    },
+    "url": "file:///mnt/disk/TaoKeyu/%CE%A00/transformers-openpi"
+  }
+}

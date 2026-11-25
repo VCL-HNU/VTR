@@ -1,0 +1,18 @@
+{
+  "v_ref": 1.659994345903394,
+  "sigma_d": 0.07314953163214687,
+  "alpha_fast": 0.5,
+  "alpha_slow": 0.12,
+  "window": 16,
+  "sample_count": 168662,
+  "decoder_signature": {
+    "representation": "delta",
+    "dt": 1.0,
+    "translation_indices": [
+      0,
+      1,
+      2
+    ]
+  },
+  "source": "training-only clipped XYZ actions: /mnt/disk/TaoKeyu/DP/metaworld_cache128/action.npy; split=/mnt/disk/TaoKeyu/DP/weight/metaworld/20new/split_episodes.json; train_episodes=2218"
+}

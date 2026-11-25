@@ -1,0 +1,288 @@
+{
+  "dataset": "physical-intelligence/libero",
+  "revision": "a4336d589d589045d1c56423ffdf3b88a0e19b1f",
+  "split": "train",
+  "dt": 1.0,
+  "tasks": [
+    {
+      "task_index": 0,
+      "task": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      "calibration_path": "task_00.json",
+      "episodes": 38,
+      "frames": 9807
+    },
+    {
+      "task_index": 1,
+      "task": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      "calibration_path": "task_01.json",
+      "episodes": 36,
+      "frames": 9020
+    },
+    {
+      "task_index": 2,
+      "task": "put the yellow and white mug in the microwave and close it",
+      "calibration_path": "task_02.json",
+      "episodes": 34,
+      "frames": 9990
+    },
+    {
+      "task_index": 3,
+      "task": "turn on the stove and put the moka pot on it",
+      "calibration_path": "task_03.json",
+      "episodes": 41,
+      "frames": 10866
+    },
+    {
+      "task_index": 4,
+      "task": "put both the alphabet soup and the cream cheese box in the basket",
+      "calibration_path": "task_04.json",
+      "episodes": 43,
+      "frames": 11494
+    },
+    {
+      "task_index": 5,
+      "task": "put both the alphabet soup and the tomato sauce in the basket",
+      "calibration_path": "task_05.json",
+      "episodes": 33,
+      "frames": 9571
+    },
+    {
+      "task_index": 6,
+      "task": "put both moka pots on the stove",
+      "calibration_path": "task_06.json",
+      "episodes": 29,
+      "frames": 11808
+    },
+    {
+      "task_index": 7,
+      "task": "put both the cream cheese box and the butter in the basket",
+      "calibration_path": "task_07.json",
+      "episodes": 49,
+      "frames": 12702
+    },
+    {
+      "task_index": 8,
+      "task": "put the black bowl in the bottom drawer of the cabinet and close it",
+      "calibration_path": "task_08.json",
+      "episodes": 35,
+      "frames": 8577
+    },
+    {
+      "task_index": 9,
+      "task": "pick up the book and place it in the back compartment of the caddy",
+      "calibration_path": "task_09.json",
+      "episodes": 41,
+      "frames": 7634
+    },
+    {
+      "task_index": 10,
+      "task": "put the bowl on the plate",
+      "calibration_path": "task_10.json",
+      "episodes": 49,
+      "frames": 4563
+    },
+    {
+      "task_index": 11,
+      "task": "put the wine bottle on the rack",
+      "calibration_path": "task_11.json",
+      "episodes": 36,
+      "frames": 6224
+    },
+    {
+      "task_index": 12,
+      "task": "open the top drawer and put the bowl inside",
+      "calibration_path": "task_12.json",
+      "episodes": 36,
+      "frames": 7157
+    },
+    {
+      "task_index": 13,
+      "task": "put the cream cheese in the bowl",
+      "calibration_path": "task_13.json",
+      "episodes": 40,
+      "frames": 4203
+    },
+    {
+      "task_index": 14,
+      "task": "put the wine bottle on top of the cabinet",
+      "calibration_path": "task_14.json",
+      "episodes": 47,
+      "frames": 5004
+    },
+    {
+      "task_index": 15,
+      "task": "push the plate to the front of the stove",
+      "calibration_path": "task_15.json",
+      "episodes": 33,
+      "frames": 4990
+    },
+    {
+      "task_index": 16,
+      "task": "turn on the stove",
+      "calibration_path": "task_16.json",
+      "episodes": 50,
+      "frames": 4454
+    },
+    {
+      "task_index": 17,
+      "task": "put the bowl on the stove",
+      "calibration_path": "task_17.json",
+      "episodes": 48,
+      "frames": 4854
+    },
+    {
+      "task_index": 18,
+      "task": "put the bowl on top of the cabinet",
+      "calibration_path": "task_18.json",
+      "episodes": 46,
+      "frames": 4574
+    },
+    {
+      "task_index": 19,
+      "task": "open the middle drawer of the cabinet",
+      "calibration_path": "task_19.json",
+      "episodes": 43,
+      "frames": 6019
+    },
+    {
+      "task_index": 20,
+      "task": "pick up the orange juice and place it in the basket",
+      "calibration_path": "task_20.json",
+      "episodes": 45,
+      "frames": 6291
+    },
+    {
+      "task_index": 21,
+      "task": "pick up the ketchup and place it in the basket",
+      "calibration_path": "task_21.json",
+      "episodes": 45,
+      "frames": 6919
+    },
+    {
+      "task_index": 22,
+      "task": "pick up the cream cheese and place it in the basket",
+      "calibration_path": "task_22.json",
+      "episodes": 45,
+      "frames": 6378
+    },
+    {
+      "task_index": 23,
+      "task": "pick up the bbq sauce and place it in the basket",
+      "calibration_path": "task_23.json",
+      "episodes": 46,
+      "frames": 6723
+    },
+    {
+      "task_index": 24,
+      "task": "pick up the alphabet soup and place it in the basket",
+      "calibration_path": "task_24.json",
+      "episodes": 44,
+      "frames": 6867
+    },
+    {
+      "task_index": 25,
+      "task": "pick up the milk and place it in the basket",
+      "calibration_path": "task_25.json",
+      "episodes": 45,
+      "frames": 6443
+    },
+    {
+      "task_index": 26,
+      "task": "pick up the salad dressing and place it in the basket",
+      "calibration_path": "task_26.json",
+      "episodes": 47,
+      "frames": 6200
+    },
+    {
+      "task_index": 27,
+      "task": "pick up the butter and place it in the basket",
+      "calibration_path": "task_27.json",
+      "episodes": 45,
+      "frames": 7102
+    },
+    {
+      "task_index": 28,
+      "task": "pick up the tomato sauce and place it in the basket",
+      "calibration_path": "task_28.json",
+      "episodes": 42,
+      "frames": 6097
+    },
+    {
+      "task_index": 29,
+      "task": "pick up the chocolate pudding and place it in the basket",
+      "calibration_path": "task_29.json",
+      "episodes": 50,
+      "frames": 7964
+    },
+    {
+      "task_index": 30,
+      "task": "pick up the black bowl next to the cookie box and place it on the plate",
+      "calibration_path": "task_30.json",
+      "episodes": 46,
+      "frames": 5775
+    },
+    {
+      "task_index": 31,
+      "task": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "calibration_path": "task_31.json",
+      "episodes": 42,
+      "frames": 6257
+    },
+    {
+      "task_index": 32,
+      "task": "pick up the black bowl on the ramekin and place it on the plate",
+      "calibration_path": "task_32.json",
+      "episodes": 39,
+      "frames": 4472
+    },
+    {
+      "task_index": 33,
+      "task": "pick up the black bowl on the stove and place it on the plate",
+      "calibration_path": "task_33.json",
+      "episodes": 35,
+      "frames": 4747
+    },
+    {
+      "task_index": 34,
+      "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "calibration_path": "task_34.json",
+      "episodes": 45,
+      "frames": 4487
+    },
+    {
+      "task_index": 35,
+      "task": "pick up the black bowl on the cookie box and place it on the plate",
+      "calibration_path": "task_35.json",
+      "episodes": 43,
+      "frames": 4287
+    },
+    {
+      "task_index": 36,
+      "task": "pick up the black bowl next to the plate and place it on the plate",
+      "calibration_path": "task_36.json",
+      "episodes": 47,
+      "frames": 5570
+    },
+    {
+      "task_index": 37,
+      "task": "pick up the black bowl next to the ramekin and place it on the plate",
+      "calibration_path": "task_37.json",
+      "episodes": 45,
+      "frames": 5940
+    },
+    {
+      "task_index": 38,
+      "task": "pick up the black bowl from table center and place it on the plate",
+      "calibration_path": "task_38.json",
+      "episodes": 46,
+      "frames": 5343
+    },
+    {
+      "task_index": 39,
+      "task": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "calibration_path": "task_39.json",
+      "episodes": 44,
+      "frames": 6092
+    }
+  ]
+}
