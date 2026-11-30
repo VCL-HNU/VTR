@@ -42,7 +42,9 @@ def main():
         'warmup_queries':shared['warmup_queries'],
     }
     paths_file=ROOT/'runtime/paths.json'
-    paths=read(paths_file if paths_file.exists() else ROOT/'paths.local.json')
+    if not paths_file.exists():paths_file=ROOT/'paths.local.json'
+    if not paths_file.exists():paths_file=ROOT/'paths.example.json'
+    paths=read(paths_file)
     for key in ['pi0_libero_checkpoint','pi0_tokenizer']:
         path=Path(paths[key])
         paths[key]=str(path if path.is_absolute() else ROOT/path)
