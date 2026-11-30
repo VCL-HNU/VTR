@@ -65,11 +65,17 @@ def main():
     print('Profile:',p['id'],flush=True)
     if p['note']:print(p['note'],flush=True)
     if args.dry_run:return
+    if sys.platform!='linux':parser.error('Run on a Linux x86_64 NVIDIA server; see ENVIRONMENT.md')
+    if not Path(python).is_file():parser.error('Python interpreter does not exist: '+python+'; update paths.local.json')
     if output.exists() and any(output.iterdir()):parser.error('Output is not empty; use a fresh directory.')
     output.mkdir(parents=True,exist_ok=True)
     sys.path.insert(0,str(ROOT/'tools'))
     from prepare_assets import prepare
-    prepare(args.paths)
+    required={'dp':['dp_'+p['benchmark']+'_checkpoint'],
+              'pi0':['pi0_'+p['benchmark']+'_checkpoint','pi0_tokenizer'],
+              'fastwam':['fastwam_checkpoint']}[p['family']]
+    if p['id'].startswith('pi0_metaworld'):required+=['pi0_base']
+    prepare(args.paths,required_models=required)
     env=os.environ.copy()
     temporary=ROOT/'runtime/tmp'
     cache=ROOT/'runtime/cache'

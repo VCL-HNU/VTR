@@ -17,19 +17,22 @@ def write(path, value):
     temporary.replace(path)
 
 
-def prepare(paths_file):
+def prepare(paths_file, required_models=()):
     (ROOT/'runtime').mkdir(parents=True,exist_ok=True)
     with (ROOT/'runtime/prepare.lock').open('a') as lock:
         fcntl.flock(lock,fcntl.LOCK_EX)
-        return _prepare(paths_file)
+        return _prepare(paths_file, required_models)
 
 
-def _prepare(paths_file):
+def _prepare(paths_file, required_models=()):
     paths = json.loads(Path(paths_file).read_text())
     for key in ['pi0_base','pi0_tokenizer','pi0_libero_checkpoint','pi0_metaworld_checkpoint',
                 'dp_libero_checkpoint','dp_metaworld_checkpoint','fastwam_checkpoint']:
         if not Path(paths[key]).is_absolute():
             paths[key]=str((Path(paths_file).resolve().parent/paths[key]).resolve())
+    for key in required_models:
+        if not Path(paths[key]).exists():
+            raise FileNotFoundError(f'Missing {key}: {paths[key]}; see WEIGHTS.md')
     runtime = ROOT / 'runtime'
     (runtime/'unused_datasets').mkdir(parents=True,exist_ok=True)
     staged = runtime / 'assets'
@@ -55,6 +58,8 @@ def _prepare(paths_file):
         if isinstance(value, dict):return {k:rewrite(v) for k,v in value.items()}
         if isinstance(value, list):return [rewrite(v) for v in value]
         if isinstance(value, str):
+            if value == 'weights/paligemma_tokenizer':
+                return str(Path(paths['pi0_tokenizer']))
             # Frozen configs can refer to the prior package location after a move.
             for name in ['pi0_base','pi0_metaworld','pi0_libero']:
                 suffix='/runtime/assets/'+name
@@ -86,14 +91,17 @@ def _prepare(paths_file):
         return str(target)
 
     ready = dict(paths)
-    ready['pi0_base'] = stage(paths['pi0_base'],staged/'pi0_base')
-    ready['pi0_metaworld_checkpoint'] = stage(paths['pi0_metaworld_checkpoint'],staged/'pi0_metaworld')
-    ready['pi0_libero_checkpoint'] = stage(paths['pi0_libero_checkpoint'],staged/'pi0_libero')
+    for key, name in [('pi0_base','pi0_base'), ('pi0_metaworld_checkpoint','pi0_metaworld'),
+                      ('pi0_libero_checkpoint','pi0_libero')]:
+        if Path(paths[key]).is_dir():
+            ready[key] = stage(paths[key], staged/name)
     for name in ['dp_libero','dp_metaworld']:
         target=staged/name/'checkpoints/latest.ckpt'
-        link(paths[name+'_checkpoint'],target)
-        ready[name+'_checkpoint']=str(target)
-    shutil.copy2(ROOT/'assets/task_descriptions.json',staged/'dp_metaworld/task_descriptions.json')
+        if Path(paths[name+'_checkpoint']).is_file():
+            link(paths[name+'_checkpoint'],target)
+            ready[name+'_checkpoint']=str(target)
+    if (staged/'dp_metaworld').is_dir():
+        shutil.copy2(ROOT/'assets/task_descriptions.json',staged/'dp_metaworld/task_descriptions.json')
     for name in ['libero_dp','libero_pi0','libero_fastwam']:
         lib=ROOT/'code'/name/'libero/libero'
         # Both LIBERO variants also use a package-relative assets directory.

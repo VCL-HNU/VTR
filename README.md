@@ -1,6 +1,12 @@
-# VTR：LIBERO / MetaWorld 推理复现
+# VTR：LIBERO / MetaWorld 训练与推理
 
-**运行前选择空闲的 NVIDIA RTX A6000，并将`--gpu 4`改为该卡编号。计时实验必须独占同一张A6000，全程不要与其他推理或训练并行。**
+Adaptive Action Chunking via Velocity Trends for Robotic Manipulation。
+
+面向 **Linux x86_64 + NVIDIA GPU** 服务器。提供 DP 训练、π₀ 微调、FastWAM 可选微调，以及固定动作块、VTR、PACE、AutoHorizon、AAC、消融和计时评测。VTR 是推理期调度器，无需重新训练策略；当前整条候选序列扫描逻辑保持原实现。
+
+**当前为代码发布：权重和数据集不提交到 Git。** 公开权重链接与下载命令见 [WEIGHTS.md](WEIGHTS.md)，公开训练数据和完整训练步骤见 [TRAINING.md](TRAINING.md)。自训练 DP 权重和 MetaWorld 适配器后续单独发布。代码、环境和配置可先检查，推理须先准备对应模型。
+
+**运行前选择空闲的 NVIDIA GPU，并将`--gpu 4`改为该卡编号。统一计时实验必须独占同一张RTX A6000，全程不要与其他推理或训练并行。**
 
 以下命令分别独立运行，使用1线程、CPU核心24和25；按实际分配修改CPU编号。启动器自动准备本包路径，输出保存到`outputs/<实验名>/<时间>/`。
 
@@ -22,6 +28,56 @@ cp paths.example.json paths.local.json
 python3 tools/prepare_assets.py
 python3 tools/check_environment.py
 ```
+
+仅检查代码包，无需安装三个模型环境或下载权重：
+
+```bash
+python3 tools/verify_bundle.py
+python3 run.py --list
+python3 run.py pi0_libero_vtr --dry-run
+```
+
+下载公开资产（使用已安装 `huggingface_hub` 的 π₀ 环境；这里只在你执行命令时下载）：
+
+```bash
+PI0_PY="$PWD/runtime/envs/vtr_pi0/bin/python"
+"$PI0_PY" tools/download_public.py pi0_libero
+"$PI0_PY" tools/download_public.py tokenizer
+# 可选：FastWAM 和 MetaWorld 基础模型
+"$PI0_PY" tools/download_public.py fastwam
+"$PI0_PY" tools/download_public.py pi0_base
+```
+
+公开模型下载固定版本，并复制本仓库归档的模型与处理器配置。MetaWorld的4维状态/动作接口由训练/适配器配置提供，基础模型保留32维填充接口。下载后执行 `python3 tools/prepare_assets.py`。资产准备支持只放齐某个实验所需权重，不要求先取得全部模型。PaliGemma 若提示无权限，需先在模型页面接受条款并用 `huggingface-cli login` 登录。
+
+## 训练与公开数据
+
+| 用途 | 公开数据入口 | 本仓库训练入口 |
+|---|---|---|
+| DP LIBERO | [官方 LIBERO HDF5 数据集](https://github.com/Lifelong-Robot-Learning/LIBERO#datasets) | `train.py dp_libero` |
+| DP MetaWorld / π₀ MetaWorld | [LeRobot MetaWorld MT50](https://huggingface.co/datasets/lerobot/metaworld_mt50) | `train.py dp_metaworld` / `pi0_metaworld` |
+| π₀ LIBERO / 可选 FastWAM 微调 | [HuggingFaceVLA LIBERO](https://huggingface.co/datasets/HuggingFaceVLA/libero) | `train.py pi0_libero` / `fastwam_libero` |
+
+DP 超参数由原实验检查点提取：LIBERO 15轮、MetaWorld 60轮，均使用最后 EMA 权重；π₀ MetaWorld 保存第28000步适配器用于评测。训练代码包含按回合划分验证集、任务均衡采样、MetaWorld成功轨迹筛选与填充标签掩码、EMA、检查点和续训。数据转换、训练命令、公开模型父检查点与新权重接入评测步骤统一见 **[TRAINING.md](TRAINING.md)**。
+
+原始筛选后的回合ID未随旧检查点归档，新训练流程会保存 `split.json`，便于之后核对；公开数据版本变化不应被当成同一份训练划分。FastWAM可选微调示例独立于其公开检查点的原始训练配方。
+
+## 运行前验证
+
+完成对应环境和权重配置后，先运行一任务一回合检查，再启动下方完整实验：
+
+```bash
+python3 tools/prepare_assets.py
+python3 tools/check_environment.py
+python3 tools/validate_cli.py
+python3 run.py pi0_libero_vtr --gpu 0 --threads 1 --smoke
+python3 run.py dp_libero_fixed20 --gpu 0 --threads 1 --smoke
+python3 run.py fastwam_libero_fixed30 --gpu 0 --threads 1 --smoke
+```
+
+`--smoke` 仅用于检查模型加载、仿真和结果写入，不是论文结果。普通推理可用兼容的NVIDIA GPU；下方统一计时实验强制独占RTX A6000。CPU核编号通过 `lscpu` 核对，机器没有24、25号核时修改或省略 `--cpus`。
+
+仓库附带 Linux CPU 自动检查：代码哈希、17个评测入口、VTR/消融配置、数据窗口和掩码、一次小模型训练、EMA检查点加载推理及续训。GPU仿真与完整训练需在目标服务器执行上述命令验证。
 
 ## LIBERO：DP
 

@@ -17,7 +17,9 @@
 | PEFT | 不使用 | 0.21.0 | 不使用 |
 | Diffusers | 0.11.1 | 0.35.2 | 0.39.0 |
 
-表格是整理当日已安装环境的版本，不是假定的历史锁定环境。完整版本见各环境的 `versions.json`。新建环境使用本包 `environments/` 中的锁定清单和 `setup_env.sh`。
+表格是整理当日已安装环境的版本，不是假定的历史锁定环境。完整版本见各环境的 `versions.json`。新建环境使用本包 `environments/` 中的锁定清单和 `setup_env.sh`。安装器只支持Linux x86_64；不以Windows原生运行为目标。
+
+DP安装清单已修复Numba/llvmlite冲突：`numba==0.56.4`搭配`llvmlite==0.39.1`，与Conda锁内构建一致。原服务器的pip清单另存为 `environments/dp/requirements-snapshot.txt`，用于留档；安装器使用精简的 `requirements-pip.txt`，不再安装与本包推理/训练无关的服务器工具。安装末尾会运行 `pip check`，依赖冲突会使安装失败，不能跳过后继续当作成功环境。
 
 ## 本机路径配置
 
@@ -38,7 +40,7 @@ bash setup_env.sh pi0
 bash setup_env.sh fastwam
 ```
 
-脚本分别建立 `runtime/envs/vtr_dp`、`runtime/envs/vtr_pi0`、`runtime/envs/vtr_fastwam`。DP与π₀先从 `conda-explicit-linux-64.txt` 安装具体Conda构建，再补齐该环境的pip包。FastWAM创建Python 3.12环境，再安装完整pip版本清单。Conda锁文件面向Linux x86_64；安装需要软件源连接。
+脚本分别建立 `runtime/envs/vtr_dp`、`runtime/envs/vtr_pi0`、`runtime/envs/vtr_fastwam`。DP通过pytorch/conda-forge安装Python3.9、PyTorch1.12.1、Torchvision0.13.1和CUDA11.6运行库，再补齐核心pip包；π₀创建Python3.11环境、FastWAM创建Python3.12环境，各自安装pip清单。原 `conda-explicit-linux-64.txt` 与版本快照保留用于核对旧服务器，默认安装器不再复刻其中所有无关组件。安装需要软件源连接。
 
 π₀的修改版Transformers与LeRobot使用本包源码，`--no-deps`安装，保留记录中的版本组合。FastWAM使用另一份LeRobot源码；不要用其Transformers 5.x替换π₀的Transformers。复制的LIBERO模块由启动器加入 `PYTHONPATH`，分别保持DP原版与两个环境中的hf-libero实现。
 
@@ -89,9 +91,9 @@ Robosuite 1.4默认把日志写到固定的`/tmp/robosuite.log`，本机该文�
 
 FastWAM来源配置为 `ZibinDong/fastwam_libero_uncond_2cam224`，目录至少需要模型配置、`model.safetensors`、`Wan2.2_VAE.safetensors`、`models_t5_umt5-xxl-enc-bf16.safetensors`、`google/umt5-xxl/` Tokenizer及预/后处理配置和统计。`local_wan.py`保留原Wan VAE与文本编码器的加载逻辑：冻结文本编码器留在CPU，提示词嵌入缓存，策略与VAE使用GPU。
 
-公开仓库不含 `weights/`。需要准备的文件、来源说明和校验方式见 [WEIGHTS.md](WEIGHTS.md)；原模型文件哈希保留在 `WEIGHTS.sha256`。本包不包含训练数据或历史推理结果。
+公开仓库不含 `weights/`。公开模型下载链接、命令与校验方式见 [WEIGHTS.md](WEIGHTS.md)；原模型文件哈希保留在 `WEIGHTS.sha256`。本包不包含训练数据或历史推理结果；公开数据下载及新补的训练代码流程见 [TRAINING.md](TRAINING.md)。
 
-`prepare_assets.py`在 `runtime/assets/` 中生成适用于当前包位置的JSON和指向本包 `weights/` 的运行时链接，修复迁移后的路径。DP MetaWorld需要的任务ID映射文件也已附带。
+`prepare_assets.py`在 `runtime/assets/` 中为已存在的权重生成适用于当前包位置的JSON和运行时链接，修复迁移后的路径。缺少无关实验权重不会阻止其他入口；启动器检查所选实验必需的模型，缺失时明确提示。DP MetaWorld需要的任务ID映射文件也已附带。三个LIBERO包的共享资源链接亦由该脚本重建。
 
 迁移本地完整副本时保留 `weights/`，修改三个Python环境路径，再运行 `python3 tools/prepare_assets.py`，它会重建当前包位置对应的运行配置和链接。保留 `runtime/envs/` 中已安装的环境。权重字段已使用相对路径，不必逐个修改。不要把不同基础模型当成同一权重。
 

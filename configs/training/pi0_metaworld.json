@@ -1,0 +1,287 @@
+{
+  "dataset": {
+    "repo_id": "lerobot/metaworld_mt50",
+    "root": null,
+    "episodes": null,
+    "image_transforms": {
+      "enable": false,
+      "max_num_transforms": 3,
+      "random_order": false,
+      "tfs": {
+        "brightness": {
+          "weight": 1.0,
+          "type": "ColorJitter",
+          "kwargs": {
+            "brightness": [
+              0.8,
+              1.2
+            ]
+          }
+        },
+        "contrast": {
+          "weight": 1.0,
+          "type": "ColorJitter",
+          "kwargs": {
+            "contrast": [
+              0.8,
+              1.2
+            ]
+          }
+        },
+        "saturation": {
+          "weight": 1.0,
+          "type": "ColorJitter",
+          "kwargs": {
+            "saturation": [
+              0.5,
+              1.5
+            ]
+          }
+        },
+        "hue": {
+          "weight": 1.0,
+          "type": "ColorJitter",
+          "kwargs": {
+            "hue": [
+              -0.05,
+              0.05
+            ]
+          }
+        },
+        "sharpness": {
+          "weight": 1.0,
+          "type": "SharpnessJitter",
+          "kwargs": {
+            "sharpness": [
+              0.5,
+              1.5
+            ]
+          }
+        },
+        "affine": {
+          "weight": 1.0,
+          "type": "RandomAffine",
+          "kwargs": {
+            "degrees": [
+              -5.0,
+              5.0
+            ],
+            "translate": [
+              0.05,
+              0.05
+            ]
+          }
+        }
+      }
+    },
+    "revision": "b46a1c185a2368660650a82ac5a5083a56722f48",
+    "use_imagenet_stats": true,
+    "video_backend": "torchcodec",
+    "streaming": false,
+    "streaming_max_num_shards": 50,
+    "streaming_buffer_size": 1000
+  },
+  "env": {
+    "type": "metaworld",
+    "task": "reach-v3,door-open-v3,peg-insert-side-v3,assembly-v3,push-v3,shelf-place-v3",
+    "fps": 80,
+    "features": {
+      "action": {
+        "type": "ACTION",
+        "shape": [
+          4
+        ]
+      },
+      "agent_pos": {
+        "type": "STATE",
+        "shape": [
+          4
+        ]
+      },
+      "pixels/top": {
+        "type": "VISUAL",
+        "shape": [
+          480,
+          480,
+          3
+        ]
+      }
+    },
+    "features_map": {
+      "action": "action",
+      "agent_pos": "observation.state",
+      "top": "observation.image",
+      "pixels/top": "observation.image"
+    },
+    "max_parallel_tasks": 1,
+    "disable_env_checker": true,
+    "episode_length": 400,
+    "obs_type": "pixels_agent_pos",
+    "render_mode": "rgb_array",
+    "multitask_eval": true
+  },
+  "policy": {
+    "type": "pi0",
+    "n_obs_steps": 1,
+    "input_features": {
+      "observation.state": {
+        "type": "STATE",
+        "shape": [
+          4
+        ]
+      },
+      "observation.environment_state": {
+        "type": "ENV",
+        "shape": [
+          39
+        ]
+      },
+      "observation.image": {
+        "type": "VISUAL",
+        "shape": [
+          3,
+          480,
+          480
+        ]
+      }
+    },
+    "output_features": {
+      "action": {
+        "type": "ACTION",
+        "shape": [
+          4
+        ]
+      }
+    },
+    "device": "cuda",
+    "use_amp": false,
+    "use_peft": true,
+    "push_to_hub": false,
+    "repo_id": null,
+    "private": null,
+    "tags": null,
+    "license": null,
+    "pretrained_path": null,
+    "paligemma_variant": "gemma_2b",
+    "action_expert_variant": "gemma_300m",
+    "dtype": "bfloat16",
+    "chunk_size": 50,
+    "n_action_steps": 50,
+    "max_state_dim": 32,
+    "max_action_dim": 32,
+    "num_inference_steps": 10,
+    "time_sampling_beta_alpha": 1.5,
+    "time_sampling_beta_beta": 1.0,
+    "time_sampling_scale": 0.999,
+    "time_sampling_offset": 0.001,
+    "min_period": 0.004,
+    "max_period": 4.0,
+    "rtc_config": null,
+    "image_resolution": [
+      224,
+      224
+    ],
+    "empty_cameras": 0,
+    "normalization_mapping": {
+      "VISUAL": "IDENTITY",
+      "STATE": "MEAN_STD",
+      "ACTION": "MEAN_STD"
+    },
+    "gradient_checkpointing": true,
+    "compile_model": false,
+    "compile_mode": "max-autotune",
+    "freeze_vision_encoder": false,
+    "train_expert_only": false,
+    "optimizer_lr": 2.5e-05,
+    "optimizer_betas": [
+      0.9,
+      0.95
+    ],
+    "optimizer_eps": 1e-08,
+    "optimizer_weight_decay": 1e-10,
+    "optimizer_grad_clip_norm": 1.0,
+    "scheduler_warmup_steps": 1000,
+    "scheduler_decay_steps": 30000,
+    "scheduler_decay_lr": 2.5e-06,
+    "tokenizer_max_length": 48
+  },
+  "output_dir": "outputs/train/pi0_metaworld",
+  "job_name": "metaworld_pi0_official_aligned",
+  "resume": false,
+  "seed": 42,
+  "num_workers": 1,
+  "batch_size": 64,
+  "steps": 30000,
+  "eval_freq": 5000,
+  "log_freq": 50,
+  "tolerance_s": 0.0001,
+  "save_checkpoint": true,
+  "save_freq": 1000,
+  "use_policy_training_preset": true,
+  "optimizer": {
+    "type": "adamw",
+    "lr": 2.5e-05,
+    "weight_decay": 1e-10,
+    "grad_clip_norm": 1.0,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08
+  },
+  "scheduler": {
+    "type": "cosine_decay_with_warmup",
+    "num_warmup_steps": 1000,
+    "num_decay_steps": 30000,
+    "peak_lr": 2.5e-05,
+    "decay_lr": 2.5e-06,
+    "restart_step": null,
+    "restart_initial_lr": null,
+    "restart_peak_lr": null,
+    "restart_warmup_steps": 0
+  },
+  "eval": {
+    "n_episodes": 5,
+    "batch_size": 1,
+    "use_async_envs": false
+  },
+  "wandb": {
+    "enable": false,
+    "disable_artifact": false,
+    "project": "lerobot",
+    "entity": null,
+    "notes": null,
+    "run_id": null,
+    "mode": null
+  },
+  "peft": {
+    "target_modules": ".*\\.(gemma_expert\\.model|paligemma\\.model\\.language_model)\\.layers\\.[0-9]+\\.(self_attn\\.(q|k|v|o)_proj|mlp\\.(gate|up|down)_proj)",
+    "full_training_modules": [
+      "vision_tower",
+      "multi_modal_projector",
+      "state_proj",
+      "action_in_proj",
+      "action_out_proj",
+      "action_time_mlp_in",
+      "action_time_mlp_out"
+    ],
+    "method_type": "LORA",
+    "init_type": null,
+    "r": 32,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "rank_pattern": {
+      ".*paligemma\\.model\\.language_model\\.layers\\.[0-9]+\\.(self_attn|mlp)\\..*_proj": 16
+    },
+    "alpha_pattern": {
+      ".*paligemma\\.model\\.language_model\\.layers\\.[0-9]+\\.(self_attn|mlp)\\..*_proj": 16.0
+    }
+  },
+  "use_rabc": false,
+  "rabc_progress_path": null,
+  "rabc_kappa": 0.01,
+  "rabc_epsilon": 1e-06,
+  "rabc_head_mode": "sparse",
+  "rename_map": {},
+  "checkpoint_path": null
+}
