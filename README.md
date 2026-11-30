@@ -1,4 +1,4 @@
-# VTR：LIBERO / MetaWorld 训练与推理
+# VTR：Adaptive Action Chunking via Velocity Trends for Robotic Manipulation
 
 Adaptive Action Chunking via Velocity Trends for Robotic Manipulation。
 
