@@ -4,7 +4,7 @@ Adaptive Action Chunking via Velocity Trends for Robotic Manipulation。
 
 面向 **Linux x86_64 + NVIDIA GPU** 服务器。提供 DP 训练、π₀ 微调、FastWAM 可选微调，以及固定动作块、VTR、PACE、AutoHorizon、AAC、消融和计时评测。VTR 是推理期调度器，无需重新训练策略；当前整条候选序列扫描逻辑保持原实现。
 
-**当前为代码发布：权重和数据集不提交到 Git。** 公开权重链接与下载命令见 [WEIGHTS.md](WEIGHTS.md)，公开训练数据和完整训练步骤见 [TRAINING.md](TRAINING.md)。自训练 DP 权重和 MetaWorld 适配器后续单独发布。代码、环境和配置可先检查，推理须先准备对应模型。
+**模型权重和数据集不提交到Git源代码历史。** 自训练DP权重和π₀ MetaWorld适配器已通过 [GitHub Releases](https://github.com/VCL-HNU/VTR/releases/tag/self-trained-weights-v1) 单独发布；自训练与第三方公开权重的下载、解压和校验命令见 [WEIGHTS.md](WEIGHTS.md)，公开训练数据和完整训练步骤见 [TRAINING.md](TRAINING.md)。推理前须先准备对应模型。
 
 **运行前选择空闲的 NVIDIA GPU，并将`--gpu 4`改为该卡编号。统一计时实验必须独占同一张RTX A6000，全程不要与其他推理或训练并行。**
 

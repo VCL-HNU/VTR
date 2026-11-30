@@ -4,6 +4,7 @@
 /runtime/
 /outputs/
 /datasets/
+/downloads/
 /data/
 /checkpoints/
 *.ckpt
