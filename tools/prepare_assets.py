@@ -55,7 +55,11 @@ def _prepare(paths_file, required_models=()):
         raise RuntimeError(f'Long symlink chain: {path}')
 
     def rewrite(value):
-        if isinstance(value, dict):return {k:rewrite(v) for k,v in value.items()}
+        if isinstance(value, dict):
+            result={k:rewrite(v) for k,v in value.items()}
+            if result.get('registry_name')=='tokenizer_processor':
+                result['config']['tokenizer_name']=str(Path(paths['pi0_tokenizer']))
+            return result
         if isinstance(value, list):return [rewrite(v) for v in value]
         if isinstance(value, str):
             if value == 'weights/paligemma_tokenizer':
@@ -86,7 +90,10 @@ def _prepare(paths_file, required_models=()):
         target.mkdir(parents=True,exist_ok=True)
         for entry in source.iterdir():
             if entry.is_dir():continue
-            if entry.suffix=='.json':write(target/entry.name,rewrite(json.loads(resolve(entry).read_text())))
+            if entry.suffix=='.json':
+                value=rewrite(json.loads(resolve(entry).read_text()))
+                if entry.name=='adapter_config.json':value['base_model_name_or_path']=str(staged/'pi0_base')
+                write(target/entry.name,value)
             elif entry.name!='README.md':link(entry,target/entry.name)
         return str(target)
 

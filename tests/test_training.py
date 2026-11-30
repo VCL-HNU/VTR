@@ -15,6 +15,37 @@ from training.data import EpisodeWindows, split_episodes
 
 
 class DatasetTests(unittest.TestCase):
+    @unittest.skipUnless(sys.platform == 'linux', 'Linux symlink/flock staging')
+    def test_partial_assets_and_moved_lora_paths(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('prepare_assets_test', ROOT/'tools/prepare_assets.py')
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            module.ROOT = root
+            paths = json.loads((ROOT/'paths.example.json').read_text())
+            for name in ['pi0_base', 'pi0_metaworld', 'paligemma_tokenizer']:
+                (root/'weights'/name).mkdir(parents=True)
+            (root/'weights/pi0_base/config.json').write_text('{}')
+            (root/'weights/pi0_base/model.safetensors').write_bytes(b'fixture')
+            (root/'weights/pi0_metaworld/adapter_config.json').write_text(json.dumps(
+                {'base_model_name_or_path': '/retired-machine/weights/pi0_base'}))
+            (root/'weights/pi0_metaworld/policy_preprocessor.json').write_text(json.dumps({'steps': [
+                {'registry_name': 'tokenizer_processor', 'config': {'tokenizer_name': '/retired-tokenizer'}}]}))
+            (root/'assets/libero_assets').mkdir(parents=True)
+            for name in ['libero_dp', 'libero_pi0', 'libero_fastwam']:
+                (root/'code'/name/'libero/libero').mkdir(parents=True)
+            paths_file = root/'paths.json'
+            paths_file.write_text(json.dumps(paths))
+            ready = module.prepare(paths_file, required_models=['pi0_base', 'pi0_metaworld_checkpoint'])
+            adapter = json.loads((Path(ready['pi0_metaworld_checkpoint'])/'adapter_config.json').read_text())
+            self.assertEqual(adapter['base_model_name_or_path'], ready['pi0_base'])
+            pre = json.loads((Path(ready['pi0_metaworld_checkpoint'])/'policy_preprocessor.json').read_text())
+            self.assertEqual(pre['steps'][0]['config']['tokenizer_name'], str(root/'weights/paligemma_tokenizer'))
+            self.assertFalse(Path(ready['dp_libero_checkpoint']).exists())
+            self.assertTrue((root/'code/libero_pi0/libero/libero/assets').samefile(root/'assets/libero_assets'))
+
     def test_split_disjoint_and_deterministic(self):
         rows = [{'id': f'{t}_{i}', 'task_index': t} for t in range(2) for i in range(10)]
         train, val = split_episodes(rows)
