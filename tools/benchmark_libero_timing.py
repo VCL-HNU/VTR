@@ -92,12 +92,12 @@ def gpu_state(gpu):
 
 def require_a6000(state,*,idle=False,own_pid=None):
     if (state['name'] or '').strip() not in {'NVIDIA RTX A6000','RTX A6000'}:
-        raise RuntimeError('计时实验必须使用 NVIDIA RTX A6000；实际为 '+str(state['name']))
+        raise RuntimeError('Timing requires an NVIDIA RTX A6000; detected '+str(state['name']))
     if not state['uuid']:raise RuntimeError('GPU UUID unavailable')
     others=[pid for pid in state['process_pids'] if pid!=own_pid]
-    if others:raise RuntimeError('计时必须独占空闲A6000；检测到其他GPU进程：'+str(others))
+    if others:raise RuntimeError('Timing requires exclusive use of an idle A6000; other GPU processes: '+str(others))
     if idle and (state['utilization_percent']>5 or state['memory_used_mib']>256):
-        raise RuntimeError('A6000尚未空闲：利用率或显存占用超出启动阈值')
+        raise RuntimeError('A6000 is not idle: utilization or memory exceeds the startup threshold')
 
 
 class ExclusiveGuard(threading.Thread):
@@ -121,7 +121,7 @@ class ExclusiveGuard(threading.Thread):
 
 def check_run(stopped,guard):
     if stopped.is_set():raise InterruptedError('Stop requested')
-    if guard.violation:raise RuntimeError('计时已中止，资源检查失败：'+guard.violation)
+    if guard.violation:raise RuntimeError('Timing stopped after a resource-check failure: '+guard.violation)
 
 
 def query(c,method,observation,prompt,scheduler,pace_data):

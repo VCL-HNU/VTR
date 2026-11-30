@@ -188,18 +188,18 @@ def collect_results(output,profile,smoke=False,phase='running',strict=False):
 
 def format_results(report):
     names=LIBERO if report['benchmark']=='libero' else META
-    headers=['实验',*[LABELS[n] for n in names],'总成功率','成功数','完成进度','状态']
+    headers=['Experiment',*[LABELS[n] for n in names],'Overall success','Successes','Progress','Status']
     rows=report.get('methods',{report['experiment']:report})
     output=['\n['+report['experiment']+(' smoke' if report.get('smoke') else '')+']','| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |']
     def rate(value):return '—' if value is None else f'{value:.2f}%'
     for name,item in rows.items():
-        total=item['overall'];status={'complete':'完成','running':'运行中','failed':'失败','incomplete':'未完成'}[item['status']]
+        total=item['overall'];status={'complete':'Complete','running':'Running','failed':'Failed','incomplete':'Incomplete'}[item['status']]
         values=[name,*[rate(item['suites'][g]['success_rate_percent']) for g in names],
                 rate(total['success_rate_percent']),str(total['successes']),f"{total['episodes']}/{total['expected_episodes']}",status]
         output.append('| '+' | '.join(values)+' |')
         timing=item.get('timing')
         if timing:
-            output.append(f"{name}: 全回合平均耗时 {timing['mean_all_seconds']:.4f} 秒")
+            output.append(f"{name}: mean time over all episodes {timing['mean_all_seconds']:.4f} seconds")
     return '\n'.join(output)+'\n'
 
 

@@ -1,5 +1,5 @@
 {
-  "description": "50-15-5、阈值0.75/1.25、EWMA=.50/.12、首段默认；完整VTR与三个消融共用基础参数。",
+  "description": "50-15-5, thresholds 0.75/1.25, EWMA 0.50/0.12, default first chunk; full VTR and three ablations share the base parameters.",
   "aliases": {
     "ablation_vtr": "pi0_libero_vtr",
     "ablation_single_ewma": "pi0_libero_ablation_single_ewma",

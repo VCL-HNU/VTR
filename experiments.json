@@ -36,7 +36,7 @@
     "family": "pi0",
     "benchmark": "metaworld",
     "options": {},
-    "note": "原生固定50步，40回合/任务，seed=1000。",
+    "note": "Native fixed-50 chunk, 40 episodes per task, seed=1000.",
     "status": "configured"
   },
   {
@@ -61,7 +61,7 @@
         "warmup_queries": 0
       }
     },
-    "note": "50–5–5，动态范围5–50，EWMA=.50/.12，阈值.70/1.25，确认3/4；第28000步权重。",
+    "note": "50-5-5, adaptive range 5-50, EWMA 0.50/0.12, thresholds 0.70/1.25, confirmation counts 3/4; step-28,000 weights.",
     "status": "configured"
   },
   {
@@ -69,7 +69,7 @@
     "family": "dp",
     "benchmark": "metaworld",
     "options": {},
-    "note": "固定20步，40回合/任务，seed=1000。",
+    "note": "Fixed-20 chunk, 40 episodes per task, seed=1000.",
     "status": "configured"
   },
   {
@@ -77,7 +77,7 @@
     "family": "dp",
     "benchmark": "metaworld",
     "options": {},
-    "note": "实际20–10–10、阈值0.65/1.20、确认3/3、训练动作标定v_ref=1.659994；不是20–10–5。",
+    "note": "Actual 20-10-10, thresholds 0.65/1.20, confirmation counts 3/3, training-action calibration v_ref=1.659994; not 20-10-5.",
     "status": "configured"
   },
   {
@@ -93,7 +93,7 @@
     "family": "pi0",
     "benchmark": "libero",
     "options": {},
-    "note": "本地为LIBERO delta动作适配版本，使用归档每任务标定阈值。",
+    "note": "Local LIBERO delta-action adaptation using archived per-task calibration thresholds.",
     "status": "configured"
   },
   {
@@ -109,7 +109,7 @@
     "family": "pi0",
     "benchmark": "libero",
     "options": {},
-    "note": "8条采样轨迹，sample batch=8，前缀2–50，运动阈值0.2。",
+    "note": "Eight sampled trajectories, sample batch 8, prefix length 2-50, motion threshold 0.2.",
     "status": "configured"
   },
   {
@@ -120,7 +120,7 @@
       "libero_base_config": "ablation_config.json",
       "variant": "full"
     },
-    "note": "50-15-5，阈值0.75/1.25，EWMA=.50/.12，首段默认，seed=7。",
+    "note": "50-15-5, thresholds 0.75/1.25, EWMA 0.50/0.12, default first chunk, seed=7.",
     "status": "configured"
   },
   {
@@ -130,7 +130,7 @@
     "kind": "matched_timing",
     "options": {},
     "status": "configured",
-    "note": "必须在空闲NVIDIA RTX A6000上独占运行；同一常驻π₀模型轮换计时H50/PACE/AutoHorizon/AAC/VTR；VTR使用当前公共配置。"
+    "note": "Requires exclusive use of an idle NVIDIA RTX A6000; one resident pi0 model rotates H50/PACE/AutoHorizon/AAC/VTR timing; VTR uses the current shared configuration."
   },
   {
     "id": "pi0_libero_ablation_single_ewma",
@@ -140,7 +140,7 @@
       "libero_base_config": "ablation_config.json",
       "variant": "single_ewma"
     },
-    "note": "基于当前π₀ LIBERO VTR配置，公共参数一致。仅替换为既有单EWMA检测器，alpha=.60。",
+    "note": "Uses the current pi0 LIBERO VTR configuration and shared parameters; replaces only the detector with the existing single-EWMA variant, alpha=0.60.",
     "status": "configured",
     "base_profile": "pi0_libero_vtr"
   },
@@ -152,7 +152,7 @@
       "libero_base_config": "ablation_config.json",
       "variant": "without_lookahead_truncation"
     },
-    "note": "基于当前π₀ LIBERO VTR配置，公共参数一致。沿用既有无截断实现，同时关闭预测前瞻与执行期事件截断。",
+    "note": "Uses the current pi0 LIBERO VTR configuration and shared parameters; keeps the existing no-truncation implementation and disables predictive lookahead and execution-time event truncation.",
     "status": "configured",
     "base_profile": "pi0_libero_vtr"
   },
@@ -164,7 +164,7 @@
       "libero_base_config": "ablation_config.json",
       "variant": "without_dynamic_chunk_size_mapping"
     },
-    "note": "基于当前π₀ LIBERO VTR配置，公共参数一致。仅将动态映射替换为coarse50/fine15两档，保留检测及截断。",
+    "note": "Uses the current pi0 LIBERO VTR configuration and shared parameters; replaces dynamic mapping with coarse-50/fine-15 levels while retaining detection and truncation.",
     "status": "configured",
     "base_profile": "pi0_libero_vtr"
   }
