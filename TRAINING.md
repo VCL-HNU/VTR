@@ -117,7 +117,7 @@ python3 train.py fastwam_libero --dataset-root datasets/libero_lerobot \
   --batch-size 1 --steps 10000
 ```
 
-未来图像序列与动作序列由FastWAM的delta时间索引读取，不把单张图像重复为训练目标。Wan VAE及冻结文本编码器保持与评测相同的本地组件来源；训练显存需求远高于推理。该大模型训练路径需要在实际GPU服务器验证。
+未来图像序列与动作序列由FastWAM的delta时间索引读取，不把单张图像重复为训练目标。Wan VAE及冻结文本编码器保持与评测相同的本地组件来源；保存的 `pretrained_model` 通过相对链接引用初始检查点的这些组件，避免每次保存重复14GB文件。评测时保留初始检查点；单独迁移训练目录时需一并携带/解引用这些链接。训练显存需求远高于推理，该大模型训练路径需要在实际GPU服务器验证。
 
 ## 6. 接入评测
 

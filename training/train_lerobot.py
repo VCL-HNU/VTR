@@ -4,6 +4,7 @@ from copy import deepcopy
 from dataclasses import asdict
 import json
 import math
+import os
 from pathlib import Path
 import random
 from types import SimpleNamespace
@@ -163,6 +164,16 @@ def main():
             config.save_pretrained(model_dir)
             pre.save_pretrained(model_dir)
             post.save_pretrained(model_dir)
+            if args.family == 'fastwam':
+                # The policy tensor excludes frozen Wan components. Keep a usable local
+                # checkpoint without duplicating these 14 GB files at every save step.
+                for name in ['Wan2.2_VAE.safetensors', 'models_t5_umt5-xxl-enc-bf16.safetensors',
+                             'google', 'libero_uncond_2cam224_dataset_stats.json']:
+                    source = args.checkpoint.resolve()/name
+                    if not source.exists():
+                        raise FileNotFoundError('Missing frozen FastWAM component: '+str(source))
+                    (model_dir/name).symlink_to(os.path.relpath(source, model_dir),
+                                               target_is_directory=source.is_dir())
             (model_dir/'train_config.json').write_text(json.dumps(effective, indent=2)+'\n')
             torch.save({'step': step+1, 'optimizer': optimizer.state_dict(), 'scheduler': scheduler.state_dict(),
                         'config': effective, 'loader_rng': generator.get_state(),
